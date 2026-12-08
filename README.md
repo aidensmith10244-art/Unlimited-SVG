@@ -23,6 +23,12 @@
   </a>
 </div>
 
+<div align="center">
+
+<img src="assets/unlimited-logo.jpg" width="300" alt="unlimited-logo" />
+
+</div>
+
 <h3 align="center">Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything.</h3>
 
 <div align="center">
@@ -31,6 +37,8 @@
 <img src="assets/unlimited-svg-case-studies.gif" width="100%" alt="Unlimited-SVG case studies" />
 
 </div>
+
+
 
 
 ## Release
